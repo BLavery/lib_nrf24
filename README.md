@@ -3,6 +3,10 @@ lib_nrf24
 
 Python2/3 library for NRF24L01+ Transceivers
 
+To install:
+	
+	python setup.py install
+	
 V0.3 beta
 
 For Raspberry Pi and virtual-GPIO.
